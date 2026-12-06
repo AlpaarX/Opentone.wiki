@@ -4,10 +4,12 @@
 
 Demonstrate that milestone 0.01 works across the target platforms and document measured performance and remaining limitations.
 
-## Dependencies
+## Status
 
-- Tasks [01](Milestone-0.01-01-project-foundation), [02](Milestone-0.01-02-project-model-and-editing), [03](Milestone-0.01-03-project-storage-and-import), [04](Milestone-0.01-04-audio-playback-engine), [05](Milestone-0.01-05-live-arrangement-updates), [06](Milestone-0.01-06-application-shell-and-project-browser) and [07](Milestone-0.01-07-timeline-and-clip-editing).
-- Focused checks belong to their implementation tasks; this task integrates them and validates complete workflows.
+The [validation archive](Validation) records the integrated backend scenario
+and ten-minute CoreAudio measurement. The [v0.0.1 release](https://github.com/AlpaarX/Opentone/releases/tag/v0.0.1)
+has macOS and Ubuntu packages. Cross-platform focused checks, native UI
+verification, and hardware playback on the remaining platforms are still open.
 
 ## Implementation requirements
 
